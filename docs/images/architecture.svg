@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="388" viewBox="0 0 515 194" role="img"><title>A processor uses AXI4-Lite registers, FIFOs and interrupts. Direct logic can instead drive the same native master or slave. Each engine samples both open-drain lines.</title>
+<rect x="0" y="0" width="515" height="194" rx="0" fill="#F1F6F7" stroke="none" stroke-width=".65"/>
+<rect x="97" y="12" width="186" height="113" rx="4" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="109" y="30" font-size="9.4" fill="#076E73" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">AXI4-Lite peripheral</text>
+<rect x="13" y="44" width="64" height="54" rx="3" fill="#123641" stroke="none" stroke-width=".65"/>
+<text x="45" y="66" font-size="10" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">CPU</text>
+<text x="45" y="82" font-size="8.4" fill="#DDF4F2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">32-bit bus</text>
+<rect x="109" y="41" width="69" height="70" rx="3" fill="#123641" stroke="none" stroke-width=".65"/>
+<text x="143.5" y="63" font-size="9.3" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Registers</text>
+<text x="143.5" y="79" font-size="8.6" fill="#DDF4F2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">Control</text>
+<text x="143.5" y="93" font-size="8.6" fill="#DDF4F2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">and IRQ</text>
+<path d="M77,62 L109,62" stroke="#076E73" stroke-width="1.25"/>
+<path d="M77,62 L81.0,59.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M77,62 L81.0,64.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M109,62 L105.0,64.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M109,62 L105.0,59.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M109,90 L77,90" stroke="#955919" stroke-width="1.25"/>
+<path d="M77,90 L81.0,87.5" stroke="#955919" stroke-width="1.35"/>
+<path d="M77,90 L81.0,92.5" stroke="#955919" stroke-width="1.35"/>
+<text x="93" y="83" font-size="7.5" fill="#955919" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">IRQ</text>
+<rect x="197" y="41" width="73" height="30" rx="3" fill="#DDF4F2" stroke="none" stroke-width=".65"/>
+<text x="233.5" y="54" font-size="9.1" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">TX FIFO</text>
+<text x="233.5" y="65" font-size="8" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">16 bytes</text>
+<path d="M178,56 L197,56" stroke="#076E73" stroke-width="1.25"/>
+<path d="M197,56 L193.0,58.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M197,56 L193.0,53.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M270,56 L307,56" stroke="#076E73" stroke-width="1.25"/>
+<path d="M307,56 L303.0,58.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M307,56 L303.0,53.5" stroke="#076E73" stroke-width="1.35"/>
+<rect x="197" y="81" width="73" height="30" rx="3" fill="#DDF4F2" stroke="none" stroke-width=".65"/>
+<text x="233.5" y="94" font-size="9.1" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">RX FIFO</text>
+<text x="233.5" y="105" font-size="8" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">16 bytes</text>
+<path d="M197,96 L178,96" stroke="#076E73" stroke-width="1.25"/>
+<path d="M178,96 L182.0,93.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M178,96 L182.0,98.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M307,96 L270,96" stroke="#076E73" stroke-width="1.25"/>
+<path d="M270,96 L274.0,93.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M270,96 L274.0,98.5" stroke="#076E73" stroke-width="1.35"/>
+<rect x="307" y="22" width="102" height="150" rx="4" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="358" y="39" font-size="10" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Native engine</text>
+<rect x="317" y="48" width="82" height="47" rx="3" fill="#123641" stroke="none" stroke-width=".65"/>
+<text x="358" y="67" font-size="10" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Master</text>
+<text x="358" y="83" font-size="9.3" fill="#DDF4F2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">or slave</text>
+<path d="M358,95 L358,113" stroke="#076E73" stroke-width="1.25"/>
+<path d="M358,95 L360.5,99.0" stroke="#076E73" stroke-width="1.35"/>
+<path d="M358,95 L355.5,99.0" stroke="#076E73" stroke-width="1.35"/>
+<path d="M358,113 L355.5,109.0" stroke="#076E73" stroke-width="1.35"/>
+<path d="M358,113 L360.5,109.0" stroke="#076E73" stroke-width="1.35"/>
+<rect x="317" y="113" width="82" height="45" rx="3" fill="#DDF4F2" stroke="none" stroke-width=".65"/>
+<text x="358" y="131" font-size="9" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Pad control</text>
+<text x="358" y="146" font-size="8.5" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">Sync + filter</text>
+<rect x="13" y="141" width="134" height="32" rx="3" fill="#123641" stroke="none" stroke-width=".65"/>
+<text x="80" y="161" font-size="9.5" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Application logic</text>
+<path d="M147,157 L307,157" stroke="#076E73" stroke-width="1.25"/>
+<path d="M147,157 L151.0,154.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M147,157 L151.0,159.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M307,157 L303.0,159.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M307,157 L303.0,154.5" stroke="#076E73" stroke-width="1.35"/>
+<text x="228" y="149" font-size="8.6" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">Direct native ports</text>
+<rect x="439" y="50" width="63" height="94" rx="4" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="470.5" y="67" font-size="9.5" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Pads</text>
+<path d="M409,86 L439,86" stroke="#076E73" stroke-width="1.25"/>
+<path d="M409,86 L413.0,83.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M409,86 L413.0,88.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M439,86 L435.0,88.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M439,86 L435.0,83.5" stroke="#076E73" stroke-width="1.35"/>
+<text x="470.5" y="89" font-size="9.5" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">SCL</text>
+<path d="M409,107 L439,107" stroke="#076E73" stroke-width="1.25"/>
+<path d="M409,107 L413.0,104.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M409,107 L413.0,109.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M439,107 L435.0,109.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M439,107 L435.0,104.5" stroke="#076E73" stroke-width="1.35"/>
+<text x="470.5" y="110" font-size="9.5" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">SDA</text>
+<text x="470.5" y="135" font-size="8.5" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">Pull-ups</text>
+</svg>

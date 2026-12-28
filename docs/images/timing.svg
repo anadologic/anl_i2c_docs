@@ -1,0 +1,288 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="312" viewBox="0 0 515 156" role="img"><title>Sensor ID read. START, 0x96, ACK, 0x0B, ACK, repeated START, 0x97, ACK, 0xCB, NACK, STOP. Bytes are sent most significant bit first.</title>
+<rect x="0" y="0" width="515" height="156" rx="0" fill="#F1F6F7" stroke="none" stroke-width=".65"/>
+<text x="12" y="17" font-size="9.1" fill="#162E3B" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ADT7420    /    7-bit address 0x4B</text>
+<text x="503" y="17" font-size="8.5" fill="#455C69" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-weight="400">MSB first     /     Illustrative timing</text>
+<text x="10" y="69" font-size="8.5" fill="#455C69" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">SCL</text>
+<text x="10" y="109" font-size="8.5" fill="#455C69" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">SDA</text>
+<text x="45" y="40" font-size="9.2" fill="#955919" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">S</text>
+<path d="M45,48 L45,125" stroke="#D6B581" stroke-width="0.65"/>
+<text x="265.5" y="40" font-size="9.2" fill="#955919" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Sr</text>
+<path d="M265.5,48 L265.5,125" stroke="#D6B581" stroke-width="0.65"/>
+<text x="490" y="40" font-size="9.2" fill="#955919" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">P</text>
+<path d="M490,48 L490,125" stroke="#D6B581" stroke-width="0.65"/>
+<rect x="55" y="26" width="87" height="19" rx="0" fill="#DDF4F2" stroke="none" stroke-width=".65"/>
+<text x="98.5" y="39" font-size="8.6" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Write  0x96</text>
+<rect x="143" y="26" width="10" height="98" rx="0" fill="#F9EBCD" stroke="none" stroke-width=".65"/>
+<text x="148" y="39" font-size="8" fill="#955919" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">A</text>
+<text x="60.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="71.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<text x="82.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<text x="93.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="104.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<text x="115.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="126.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="137.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<text x="148.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<rect x="154" y="26" width="87" height="19" rx="0" fill="#DDF4F2" stroke="none" stroke-width=".65"/>
+<text x="197.5" y="39" font-size="8.6" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Pointer  0x0B</text>
+<rect x="242" y="26" width="10" height="98" rx="0" fill="#F9EBCD" stroke="none" stroke-width=".65"/>
+<text x="247" y="39" font-size="8" fill="#955919" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">A</text>
+<text x="159.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<text x="170.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<text x="181.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<text x="192.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<text x="203.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="214.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<text x="225.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="236.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="247.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<rect x="278" y="26" width="87" height="19" rx="0" fill="#DDF4F2" stroke="none" stroke-width=".65"/>
+<text x="321.5" y="39" font-size="8.6" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Read  0x97</text>
+<rect x="366" y="26" width="10" height="98" rx="0" fill="#F9EBCD" stroke="none" stroke-width=".65"/>
+<text x="371" y="39" font-size="8" fill="#955919" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">A</text>
+<text x="283.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="294.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<text x="305.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<text x="316.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="327.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<text x="338.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="349.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="360.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="371.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<rect x="377" y="26" width="87" height="19" rx="0" fill="#123641" stroke="none" stroke-width=".65"/>
+<text x="420.5" y="39" font-size="8.6" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ID  0xCB</text>
+<rect x="465" y="26" width="10" height="98" rx="0" fill="#F9EBCD" stroke="none" stroke-width=".65"/>
+<text x="470" y="39" font-size="8" fill="#955919" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">N</text>
+<text x="382.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="393.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="404.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<text x="415.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<text x="426.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="437.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">0</text>
+<text x="448.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="459.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<text x="470.5" y="87" font-size="7.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">1</text>
+<path d="M34,55 L55,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M55,55 L55,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M55,74 L61,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M61,74 L61,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M61,55 L66,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M66,55 L66,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M66,74 L72,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M72,74 L72,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M72,55 L77,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M77,55 L77,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M77,74 L83,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M83,74 L83,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M83,55 L88,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M88,55 L88,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M88,74 L94,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M94,74 L94,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M94,55 L99,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M99,55 L99,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M99,74 L105,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M105,74 L105,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M105,55 L110,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M110,55 L110,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M110,74 L116,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M116,74 L116,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M116,55 L121,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M121,55 L121,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M121,74 L127,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M127,74 L127,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M127,55 L132,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M132,55 L132,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M132,74 L138,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M138,74 L138,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M138,55 L143,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M143,55 L143,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M143,74 L149,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M149,74 L149,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M149,55 L154,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M154,55 L154,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M154,74 L160,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M160,74 L160,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M160,55 L165,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M165,55 L165,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M165,74 L171,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M171,74 L171,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M171,55 L176,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M176,55 L176,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M176,74 L182,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M182,74 L182,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M182,55 L187,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M187,55 L187,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M187,74 L193,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M193,74 L193,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M193,55 L198,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M198,55 L198,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M198,74 L204,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M204,74 L204,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M204,55 L209,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M209,55 L209,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M209,74 L215,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M215,74 L215,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M215,55 L220,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M220,55 L220,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M220,74 L226,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M226,74 L226,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M226,55 L231,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M231,55 L231,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M231,74 L237,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M237,74 L237,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M237,55 L242,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M242,55 L242,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M242,74 L248,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M248,74 L248,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M248,55 L253,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M253,55 L253,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M253,74 L261,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M261,74 L261,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M261,55 L278,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M278,55 L278,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M278,74 L284,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M284,74 L284,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M284,55 L289,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M289,55 L289,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M289,74 L295,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M295,74 L295,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M295,55 L300,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M300,55 L300,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M300,74 L306,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M306,74 L306,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M306,55 L311,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M311,55 L311,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M311,74 L317,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M317,74 L317,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M317,55 L322,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M322,55 L322,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M322,74 L328,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M328,74 L328,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M328,55 L333,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M333,55 L333,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M333,74 L339,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M339,74 L339,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M339,55 L344,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M344,55 L344,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M344,74 L350,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M350,74 L350,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M350,55 L355,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M355,55 L355,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M355,74 L361,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M361,74 L361,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M361,55 L366,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M366,55 L366,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M366,74 L372,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M372,74 L372,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M372,55 L377,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M377,55 L377,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M377,74 L383,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M383,74 L383,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M383,55 L388,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M388,55 L388,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M388,74 L394,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M394,74 L394,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M394,55 L399,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M399,55 L399,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M399,74 L405,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M405,74 L405,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M405,55 L410,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M410,55 L410,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M410,74 L416,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M416,74 L416,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M416,55 L421,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M421,55 L421,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M421,74 L427,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M427,74 L427,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M427,55 L432,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M432,55 L432,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M432,74 L438,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M438,74 L438,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M438,55 L443,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M443,55 L443,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M443,74 L449,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M449,74 L449,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M449,55 L454,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M454,55 L454,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M454,74 L460,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M460,74 L460,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M460,55 L465,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M465,55 L465,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M465,74 L471,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M471,74 L471,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M471,55 L476,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M476,55 L476,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M476,74 L484,74" stroke="#455C69" stroke-width="1.4"/>
+<path d="M484,74 L484,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M484,55 L503,55" stroke="#455C69" stroke-width="1.4"/>
+<path d="M34,94 L45,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M45,94 L45,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M45,113 L57,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M57,113 L57,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M57,94 L68,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M68,94 L68,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M68,113 L79,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M79,113 L90,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M90,113 L90,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M90,94 L101,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M101,94 L101,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M101,113 L112,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M112,113 L112,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M112,94 L123,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M123,94 L134,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M134,94 L134,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M134,113 L145,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M145,113 L156,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M156,113 L167,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M167,113 L178,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M178,113 L189,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M189,113 L200,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M200,113 L200,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M200,94 L211,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M211,94 L211,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M211,113 L222,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M222,113 L222,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M222,94 L233,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M233,94 L244,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M244,94 L244,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M244,113 L255,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M255,113 L255,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M255,94 L265.5,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M265.5,94 L265.5,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M265.5,113 L280,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M280,113 L280,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M280,94 L291,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M291,94 L291,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M291,113 L302,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M302,113 L313,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M313,113 L313,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M313,94 L324,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M324,94 L324,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M324,113 L335,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M335,113 L335,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M335,94 L346,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M346,94 L357,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M357,94 L368,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M368,94 L368,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M368,113 L379,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M379,113 L379,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M379,94 L390,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M390,94 L401,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M401,94 L401,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M401,113 L412,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M412,113 L423,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M423,113 L423,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M423,94 L434,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M434,94 L434,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M434,113 L445,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M445,113 L445,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M445,94 L456,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M456,94 L467,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M467,94 L478,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M478,94 L478,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M478,113 L490,113" stroke="#076E73" stroke-width="1.4"/>
+<path d="M490,113 L490,94" stroke="#076E73" stroke-width="1.4"/>
+<path d="M490,94 L503,94" stroke="#076E73" stroke-width="1.4"/>
+<text x="12" y="143" font-size="8.4" fill="#162E3B" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600">S   START         Sr   Repeated START         P   STOP</text>
+<text x="503" y="143" font-size="8.4" fill="#955919" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-weight="700">A   ACK          N   NACK</text>
+</svg>
