@@ -2,11 +2,11 @@
 
 **I²C master and slave for native VHDL designs and AXI4-Lite systems**
 
-`anl_i2c` · v1.0.0 · 28 December 2026
+`anl_i2c` · v1.0.1 · 30 December 2026
 
-[**Open the datasheet (PDF)**](docs/anl_i2c_datasheet.pdf) · [Native interface](docs/native.md) · [AXI registers and interrupts](docs/axil.md) · [Board results](reports/validation.md) · [Release notes](CHANGELOG.md)
+[**Open the datasheet (PDF)**](docs/anl_i2c_datasheet.pdf) · [Native interface](docs/native.md) · [AXI registers and interrupts](docs/axil.md) · [Board results](reports/validation.md) · [License](LICENSE) · [Release notes](CHANGELOG.md)
 
-Read a sensor register with a repeated START, probe a target address or respond to a controller using a programmable 7-bit address. The master and slave can be instantiated independently. Both use VHDL-93 and support Standard, Fast, Fast-mode Plus and High-speed operation on a single-master bus.
+Read a sensor register with a repeated START, probe a target address or respond to a controller using a programmable 7-bit address. The master and slave can be instantiated independently. Both use VHDL-93 and support Standard, Fast, Fast-mode Plus and High-speed operation on a single-master bus. The package includes the source, Vivado IP Catalog packages for both AXI4-Lite peripherals and self-checking tests for Vivado XSim and QuestaSim.
 
 ![A native logic interface or AXI4-Lite registers and byte FIFOs connect to an I²C engine and open-drain pins.](docs/images/architecture.svg)
 
@@ -46,14 +46,14 @@ The board runs checked functional transfers. They did not measure the SCL freque
 | --- | --- |
 | [Utilization](reports/utilization.md) | The AXI master used 624 LUTs and 307 flip-flops. The AXI slave used 279 LUTs and 204 flip-flops. Both counts include the two 16-byte FIFOs per peripheral. |
 | [Post-route timing](reports/timing.md) | Both complete designs met 100 MHz in Vivado 2023.2. Review pad delays, clock crossings and warnings. |
-| [Verification](reports/verification.md) | QuestaSim measured 92.95% RTL code coverage by file. Inspect traffic, fault cases and coverage gaps. |
+| [Verification](reports/verification.md) | The regression passes in QuestaSim and Vivado XSim. QuestaSim measured 92.95% RTL code coverage by file. Inspect traffic, fault cases and coverage gaps. |
 | [Hardware validation](reports/validation.md) | Loopback, repeated START, ID, temperature and interrupt checks. [All 40 samples in CSV](reports/nexys_a7_20261228.csv). |
-| [Reproduction](reports/reproduction.md) | Clean builds and simulation checks using the delivery sources. |
+| [Reproduction](reports/reproduction.md) | Clean builds, simulation checks using the delivery sources and routed timing of the IP Catalog packages in nine AMD families. |
 
 ## Commercial package
 
-The customer ZIP includes synthesizable RTL, self-checking tests, a C driver, firmware, both board examples, build scripts and the commercial license. The purchasing company may use and modify the IP worldwide, indefinitely, across unlimited projects and sell finished products incorporating it. The license prohibits redistributing the original or modified core as reusable IP and disclaims warranties to the extent permitted by law.
+Individuals and organizations can purchase the IP. The purchaser may use and modify it indefinitely, with no limit on projects, products, units, sites or locations, and may sell finished products that contain it. The IP itself may not be redistributed, resold or shared with any other party. Read the complete [commercial license](LICENSE) before purchase. It disclaims warranties and limits liability to the extent permitted by law.
 
-This repository contains public documentation and test results. See the [documentation notice](NOTICE.md).
+The customer ZIP contains the same license, synthesizable RTL, the IP Catalog packages, self-checking tests, a C driver, firmware, both board examples and build scripts. This repository contains public documentation and test results. See the [documentation notice](NOTICE.md).
 
 [AnadoLogic](https://www.anadologic.com/) · [Contact the engineering team](mailto:info@anadologic.com)

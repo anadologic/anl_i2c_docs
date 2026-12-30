@@ -1,4 +1,6 @@
-# I²C v1.0.0 post-route timing
+# I²C post-route timing
+
+These are the v1.0.0 board images. Version 1.0.1 leaves their RTL and constraints unchanged. The [package checks](reproduction.md#ip-catalog-packages) list routed timing for the IP Catalog peripherals in nine AMD families.
 
 Vivado 2023.2 routed both [board-tested designs](validation.md) for `xc7a100tcsg324-1` on 28 December 2026. Each met its 100 MHz system clock constraint. These results describe the full reference designs at a 10 ns period. A maximum-frequency sweep was outside the test.
 

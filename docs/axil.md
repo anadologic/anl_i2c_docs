@@ -23,6 +23,10 @@ Compile the [native dependencies](../README.md#integration), FIFO and register b
 
 Connect `scl_i` and `sda_i` to the actual pad levels. Each active-high `scl_oe_o` or `sda_oe_o` pulls the corresponding pin low. Use [open-drain drivers](../README.md#native-interfaces) and external pull-ups. Both instances expose `hs_active_o`. The master also exposes `scl_pullup_o` for an external High-speed SCL current source. Leave that output open for slower modes. The [native timing and electrical limits](native.md#high-speed-mode) apply.
 
+## Vivado IP Catalog
+
+The customer package includes both peripherals in its `ip/` folder as `anadologic.com:ip:anl_i2c_master_axil:1.0` and `anadologic.com:ip:anl_i2c_slave_axil:1.0`. Add that folder as an IP repository in Vivado. The configuration dialogs set the generics above, except the address and data widths, which are fixed at 12 and 32 bits. `C_CLK_FREQ` does not follow the connected clock, so enter the actual `s_axi_aclk` rate. The packages contain no I/O buffers, so connect open-drain drivers as described above. Accesses in the 4 KiB page beyond the register map return `SLVERR`.
+
 ## Register map
 
 Offsets are word-aligned byte offsets from the peripheral base. Reset values assume default generics and an idle bus. Reserved fields read as zero and ignore writes.

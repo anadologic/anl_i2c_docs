@@ -1,4 +1,4 @@
-# I²C v1.0.0 on the Nexys A7-100T
+# I²C on the Nexys A7-100T
 
 **28 December 2026 · Vivado and Vitis 2023.2 · QuestaSim 10.7c · Windows**
 
@@ -7,6 +7,8 @@ Both designs generated bitstreams for `xc7a100tcsg324-1` and met their 100 MHz t
 [Timing](timing.md) · [Utilization](utilization.md) · [Reproduction](reproduction.md) · [IP regression](verification.md)
 
 ## Hardware tests
+
+These results were recorded for v1.0.0. Version 1.0.1 changes no RTL, driver, firmware or board design file, so they apply to it as well. The board tests were not repeated for v1.0.1.
 
 On 28 December 2026, the validation runner identified one Digilent Nexys A7-100T and programmed the two images below in sequence over USB-JTAG. The onboard ADT7420 at 7-bit address `0x4B` returned ID `0xCB` (silicon revision 3) in every logged sample. Both runs returned exit code 0. The [40 sample records](nexys_a7_20261228.csv) include the raw temperature words and the available interrupt counts.
 

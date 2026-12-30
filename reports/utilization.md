@@ -1,4 +1,6 @@
-# I²C v1.0.0 FPGA utilization
+# I²C FPGA utilization
+
+These are the v1.0.0 board images. Version 1.0.1 leaves their RTL unchanged.
 
 Vivado 2023.2 hierarchical utilization after routing on the Nexys A7-100T (`xc7a100tcsg324-1`, 100 MHz). The values below describe the original [hardware test images](validation.md#image-identification).
 

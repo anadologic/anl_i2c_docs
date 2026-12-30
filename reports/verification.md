@@ -1,10 +1,10 @@
 # Native and AXI4-Lite I²C verification report
 
-**PASS · 28 December 2026 · QuestaSim 10.7c, 64-bit Windows**
+**PASS · 30 December 2026 · QuestaSim 10.7c and Vivado XSim 2023.2, 64-bit Windows**
 
-The quick and full profiles each returned exit code 0 with zero errors and zero warnings. A fresh directory containing just the ten RTL files, ten verification files and the simulation macro reproduced the full run. The two merged text coverage reports matched the originals byte for byte.
+The RTL and benches of v1.0.1 are identical to v1.0.0. The quick and full Questa profiles each returned exit code 0 with zero errors and zero warnings, and both profiles passed in XSim. For v1.0.1 the full Questa run was repeated from an extracted customer archive. The two merged text coverage reports matched v1.0.0 byte for byte.
 
-The SHA-256 digest of the 21 files in `rtl`, `tb` and `sim` is `c5a788c6e3d8aebaa23c8c1066724d51910dc09c8e0175508d967e39f85af76d`. The digest covers each sorted repository-relative path with forward slashes, a zero byte and the file contents with LF line endings, concatenated in that order.
+The SHA-256 digest of the 22 files in `rtl`, `tb` and `sim` is `29ee09380e1f353f248fb775830b8b10ec888b13649f13cc81eb72d235848b2e`. The digest covers each sorted repository-relative path with forward slashes, a zero byte and the file contents with LF line endings, concatenated in that order.
 
 ## Reproduction
 
@@ -16,6 +16,12 @@ From the customer package root with QuestaSim and `vcover` on `PATH`, run the fo
 The macro creates isolated work libraries. It compiles RTL with `vcom -93 -lint -check_synthesis -pedanticerrors +cover=bsceft` and bench code with `vcom -2008`. The simulator uses 1 ps resolution and each bench has a watchdog. The full run ends with `I2C REGRESSION PASS full`.
 
 Each profile saves `questa.log`, individual UCDBs and text reports under `out/sim/<profile>/`. Quick and full also save `i2c.ucdb`, `coverage.txt` and `coverage_details.txt`. Substitute `master`, `slave`, `link`, `io`, `fifo`, `master_axil`, `slave_axil` or `axil_link` to run a single full bench.
+
+## Vivado XSim regression
+
+The XSim script runs the same eight benches as Questa, followed by the native board bench. Every count printed by the benches was identical in both simulators. XSim supplies no coverage figure here.
+
+Run `vivado -mode batch -source sim/xsim.tcl` from the repository root, or add `-tclargs quick` for a short run. Look for `I2C XSIM PASS`. XSim itself can exit with code 0 after a failed assertion, so the script checks the transcript, counts the completed cases and sets the exit code.
 
 ## Full regression
 
@@ -94,6 +100,8 @@ Each of these invocations deliberately terminated with exit code **1** at the ex
 | `invalid timeout` | Timeout 8 clocks with 9-clock latency | Timeout shorter than input latency |
 | `invalid axil_rate` | AXI master reset speed 200 kHz | Unsupported AXI reset speed |
 | `invalid axil_width` | AXI data width 64 | 32-bit AXI4-Lite data required |
+
+For v1.0.1, eight isolated copies of the RTL each received one fault: ignored write strobes, an interrupt acknowledge that ignores its byte lane, a missing receive-space check before a read, a wrong threshold limit, a missing error response on a full TX FIFO, a suppressed address NACK event, a suppressed underrun event and an ignored FIFO flush. The quick Questa run rejected all eight with exit code 1. The XSim script was tried on the ignored write strobes and the suppressed underrun event and rejected both with exit code 1.
 
 ## Merged RTL coverage
 
